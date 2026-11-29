@@ -98,8 +98,9 @@
         width: 100% !important;
       }
 
-      /* Plain `label` keeps this at (0,3,2), under zia's colour/weight rule; it is the only label child */
-      & > label {
+      /* Plain `label`/`input` keeps this at (0,3,2), under zia's colour/weight rule. The input is ATG's
+         rename box: it carries .tab-group-label, so without this it gets Firefox's transparent pill colour. */
+      & > :is(label, input) {
         border: none !important;
         color: var(--toolbar-color) !important;
         margin: 0 !important;
